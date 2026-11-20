@@ -1,15 +1,26 @@
-import json, os, re, time, pathlib, requests
+import re
+import requests
+from common import load_seen, save_seen, notify, norm, to_epoch, is_north_america
 
-SEEN_FILE = pathlib.Path("seen.json")
-WEBHOOK = os.environ["DISCORD_WEBHOOK"]
+# Board names (the part of the careers URL after the platform's domain).
+# The script tries Greenhouse, Lever, then Ashby for each name and remembers the one that works.
+# A name that works on none logs "no board found": fix its spelling by opening a real job link.
+SLUGS = [
+    # your list
+    "figma", "doordashusa", "pinterest", "notion", "coinbase",
+    # large tech and fintech
+    "stripe", "airbnb", "anthropic", "openai", "databricks", "cloudflare", "datadog",
+    "mongodb", "gitlab", "discord", "reddit", "lyft", "robinhood", "instacart",
+    "twitch", "asana", "samsara", "gusto", "webflow", "hubspot", "roblox",
+    # Lever and Ashby-heavy startups
+    "spotify", "palantir", "ramp", "plaid", "vercel", "linear", "supabase", "posthog",
+    # Canadian offices
+    "wealthsimple", "faire", "ada",
+]
 
-# Verify each slug by opening the company's careers page and looking at the URL
-# (boards.greenhouse.io/<slug>, jobs.lever.co/<slug>, jobs.ashbyhq.com/<slug>).
-COMPANIES = {
-    "greenhouse": ["examplecompany1"],
-    "lever": ["examplecompany2"],
-    "ashby": ["examplecompany3"],
-}
+# Optional nicer names for the Discord message. Anything missing falls back to slug.title().
+DISPLAY = {"doordashusa": "DoorDash", "gitlab": "GitLab", "hubspot": "HubSpot",
+           "mongodb": "MongoDB", "openai": "OpenAI", "posthog": "PostHog"}
 
 INTERN = re.compile(r"\b(intern|internship|co-?op)\b", re.I)
 SOFTWARE = re.compile(
@@ -20,56 +31,74 @@ EXCLUDE = re.compile(
     r"\b(mechanical|electrical|civil|chemical|hardware|manufacturing|sales|"
     r"marketing|finance|legal|recruit|hr)\b", re.I)
 
-# Leave empty to get every location.
-LOCATIONS = ["canada", "ontario", "ottawa", "toronto", "remote"]
+MAX_ALERTS = 25  # safety cap per run
+ORDER = ["greenhouse", "lever", "ashby"]
+
 
 def wanted(title, location):
     if not (INTERN.search(title) and SOFTWARE.search(title)) or EXCLUDE.search(title):
         return False
-    return not LOCATIONS or any(l in (location or "").lower() for l in LOCATIONS)
+    return is_north_america(location)
+
 
 def fetch(ats, slug):
+    """Returns a list of (title, url, location, posted_epoch)."""
     if ats == "greenhouse":
         r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", timeout=20)
         r.raise_for_status()
-        return [(j["id"], j["title"], j["absolute_url"], (j.get("location") or {}).get("name", ""))
+        return [(j["title"], j["absolute_url"], (j.get("location") or {}).get("name", ""),
+                 to_epoch(j.get("first_published") or j.get("updated_at")))
                 for j in r.json()["jobs"]]
     if ats == "lever":
         r = requests.get(f"https://api.lever.co/v0/postings/{slug}?mode=json", timeout=20)
         r.raise_for_status()
-        return [(j["id"], j["text"], j["hostedUrl"], (j.get("categories") or {}).get("location", ""))
+        return [(j["text"], j["hostedUrl"], (j.get("categories") or {}).get("location", ""),
+                 to_epoch(j.get("createdAt")))
                 for j in r.json()]
     if ats == "ashby":
         r = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}", timeout=20)
         r.raise_for_status()
-        return [(j["id"], j["title"], j["jobUrl"], j.get("location", ""))
-                for j in r.json()["jobs"]]
+        return [(j["title"], j["jobUrl"], j.get("location", ""), to_epoch(j.get("publishedAt")))
+                for j in r.json()["jobs"] if j.get("isListed", True)]
     return []
 
-def notify(company, title, location, url):
-    msg = f"**{company}**: {title}\n{location or 'Location not listed'}\n{url}"
-    r = requests.post(WEBHOOK, json={"content": msg[:1900]}, timeout=10)
-    if r.status_code == 429:  # rate limited, wait and retry once
-        time.sleep(float(r.json().get("retry_after", 2)))
-        requests.post(WEBHOOK, json={"content": msg[:1900]}, timeout=10)
-    time.sleep(1)
 
-first_run = not SEEN_FILE.exists()
-seen = set(json.loads(SEEN_FILE.read_text())) if not first_run else set()
-
-for ats, slugs in COMPANIES.items():
-    for slug in slugs:
+def find_jobs(slug, ats_map):
+    order = [ats_map[slug]] if slug in ats_map else ORDER
+    for ats in order:
         try:
             jobs = fetch(ats, slug)
-        except Exception as e:
-            print(f"{ats}/{slug} failed: {e}")
+        except Exception:
             continue
-        for job_id, title, url, location in jobs:
-            key = f"{ats}:{slug}:{job_id}"
-            if key in seen or not wanted(title, location):
-                continue
-            seen.add(key)
-            if not first_run:  # first run only records what already exists
-                notify(slug, title, location, url)
+        ats_map[slug] = ats
+        return jobs
+    print(f"{slug}: no board found")
+    return None
 
-SEEN_FILE.write_text(json.dumps(sorted(seen)))
+
+state = load_seen()
+first_run = "ats" not in state["seeded"]
+seen = set(state["urls"])
+new = []
+
+for slug in SLUGS:
+    jobs = find_jobs(slug, state["ats_map"])
+    if jobs is None:
+        continue
+    name = DISPLAY.get(slug, slug.title())
+    for title, url, location, posted in jobs:
+        key = norm(url)
+        if key in seen or not wanted(title, location):
+            continue
+        seen.add(key)
+        new.append((name, title, location, url, posted))
+
+if not first_run:  # the first run only records what already exists
+    for name, title, location, url, posted in new[:MAX_ALERTS]:
+        notify(name, title, location, url, posted)
+    if len(new) > MAX_ALERTS:
+        notify("More postings", f"{len(new) - MAX_ALERTS} more new roles not shown.", "", None)
+
+state["urls"] = list(seen)
+state["seeded"].append("ats")
+save_seen(state)
