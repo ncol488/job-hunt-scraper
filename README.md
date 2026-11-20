@@ -11,6 +11,7 @@ An automated GitHub Actions scraper that monitors **Greenhouse**, **Lever**, **A
 - **Smart Filtering:**
   - **Roles:** Matches software engineering, backend, frontend, full-stack, mobile, ML, data, security, infrastructure, and devops internships/co-ops while filtering out non-software roles (mechanical, electrical, hardware, sales, marketing, etc.).
   - **Locations:** Filters for US states, Canadian provinces, major North American tech hubs, and remote roles.
+- **Freshness:** Alerts only for postings dated within the past seven days; older or undated matching URLs are recorded without sending alerts.
 - **Deduplication & Silent Seeding:** Strips tracking parameters (`utm_*`, `ref`, `gh_src`) to avoid duplicate alerts across platforms and silently records existing listings on the initial run so you aren't spammed on setup.
 - **Dynamic Discord Timestamps:** Uses native Discord relative timestamps (`<t:epoch:R>`) so posting ages stay accurate after delivery.
 

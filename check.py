@@ -1,6 +1,6 @@
 import re
 import requests
-from common import load_seen, save_seen, notify, norm, to_epoch, is_north_america
+from common import load_seen, save_seen, notify, norm, to_epoch, is_recent_post, is_north_america
 
 # Board names (the part of the careers URL after the platform's domain).
 # The script tries Greenhouse, Lever, then Ashby for each name and remembers the one that works.
@@ -101,7 +101,7 @@ def fetch(ats, slug):
         r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", timeout=20)
         r.raise_for_status()
         return [(j["title"], j["absolute_url"], (j.get("location") or {}).get("name", ""),
-                 to_epoch(j.get("first_published") or j.get("updated_at")))
+                 to_epoch(j.get("first_published")))
                 for j in r.json()["jobs"]]
     if ats == "lever":
         r = requests.get(f"https://api.lever.co/v0/postings/{slug}?mode=json", timeout=20)
@@ -145,7 +145,8 @@ for slug in SLUGS:
         if key in seen or not wanted(title, location):
             continue
         seen.add(key)
-        new.append((name, title, location, url, posted))
+        if is_recent_post(posted):
+            new.append((name, title, location, url, posted))
 
 if not first_run:  # the first run only records what already exists
     for name, title, location, url, posted in new[:MAX_ALERTS]:

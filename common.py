@@ -37,6 +37,14 @@ def to_epoch(value):
         return None
 
 
+def is_recent_post(value):
+    posted = to_epoch(value)
+    if posted is None:
+        return False
+    age = time.time() - posted
+    return 0 <= age <= 7 * 24 * 60 * 60
+
+
 def norm(url):
     """Strip tracking params and trailing slashes so the same job matches across sources."""
     p = urlsplit(url.strip())
