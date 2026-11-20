@@ -16,11 +16,65 @@ SLUGS = [
     "spotify", "palantir", "ramp", "plaid", "vercel", "linear", "supabase", "posthog",
     # Canadian offices
     "wealthsimple", "faire", "ada",
+    # AI and deep tech
+    "cohere", "perplexity", "scaleai", "anysphere", "replit", "xai", "waymo", "spacex",
+    "andurilindustries", "nuro", "aurora", "appliedintuition",
+    # Productivity, fintech, and infrastructure
+    "dropbox", "duolingo", "affirm", "block", "brex", "rippling", "chime", "sofi",
+    "twilio", "okta", "purestorage", "elastic", "confluent",
+    # Quant firms
+    "drweng", "optiverus", "flowtraders", "akunacapitaloci", "jumptrading", "imc",
+    "citadelsecurities", "hudsonrivertrading", "twosigma", "towerresearch", "deshaw",
 ]
 
 # Optional nicer names for the Discord message. Anything missing falls back to slug.title().
-DISPLAY = {"doordashusa": "DoorDash", "gitlab": "GitLab", "hubspot": "HubSpot",
-           "mongodb": "MongoDB", "openai": "OpenAI", "posthog": "PostHog"}
+DISPLAY = {
+    "doordashusa": "DoorDash",
+    "gitlab": "GitLab",
+    "hubspot": "HubSpot",
+    "mongodb": "MongoDB",
+    "openai": "OpenAI",
+    "posthog": "PostHog",
+    # AI and deep tech
+    "cohere": "Cohere",
+    "perplexity": "Perplexity AI",
+    "scaleai": "Scale AI",
+    "anysphere": "Cursor (Anysphere)",
+    "replit": "Replit",
+    "xai": "xAI",
+    "waymo": "Waymo",
+    "spacex": "SpaceX",
+    "andurilindustries": "Anduril",
+    "nuro": "Nuro",
+    "aurora": "Aurora Innovation",
+    "appliedintuition": "Applied Intuition",
+    # Productivity, fintech, and infrastructure
+    "dropbox": "Dropbox",
+    "duolingo": "Duolingo",
+    "affirm": "Affirm",
+    "block": "Block",
+    "brex": "Brex",
+    "rippling": "Rippling",
+    "chime": "Chime",
+    "sofi": "SoFi",
+    "twilio": "Twilio",
+    "okta": "Okta",
+    "purestorage": "Pure Storage",
+    "elastic": "Elastic",
+    "confluent": "Confluent",
+    # Quant firms
+    "drweng": "DRW",
+    "optiverus": "Optiver",
+    "flowtraders": "Flow Traders",
+    "akunacapitaloci": "Akuna Capital",
+    "jumptrading": "Jump Trading",
+    "imc": "IMC Trading",
+    "citadelsecurities": "Citadel Securities",
+    "hudsonrivertrading": "Hudson River Trading",
+    "twosigma": "Two Sigma",
+    "towerresearch": "Tower Research",
+    "deshaw": "D. E. Shaw",
+}
 
 INTERN = re.compile(r"\b(intern|internship|co-?op)\b", re.I)
 SOFTWARE = re.compile(
