@@ -1,9 +1,10 @@
 import re
 import requests
-from common import load_seen, save_seen, notify, norm, to_epoch, is_recent_post, is_north_america
+from concurrent.futures import ThreadPoolExecutor
+from common import load_seen, save_seen, queue_alerts, flush_alerts, norm, to_epoch, is_recent_post, is_north_america
 
 # Board names (the part of the careers URL after the platform's domain).
-# The script tries Greenhouse, Lever, then Ashby for each name and remembers the one that works.
+# The script tries Greenhouse, Lever, Ashby, then Rippling for each name and remembers the one that works.
 # A name that works on none logs "no board found": fix its spelling by opening a real job link.
 SLUGS = [
     # your list
@@ -11,27 +12,31 @@ SLUGS = [
     # large tech and fintech
     "stripe", "airbnb", "anthropic", "openai", "databricks", "cloudflare", "datadog",
     "mongodb", "gitlab", "discord", "reddit", "lyft", "robinhood", "instacart",
-    "twitch", "asana", "samsara", "gusto", "webflow", "hubspot", "roblox",
+    "twitch", "asana", "samsara", "gusto", "webflow", "hubspotjobs", "roblox",
     # Lever and Ashby-heavy startups
     "spotify", "palantir", "ramp", "plaid", "vercel", "linear", "supabase", "posthog",
     # Canadian offices
-    "wealthsimple", "faire", "ada",
+    "wealthsimple", "faire",
     # AI and deep tech
-    "cohere", "perplexity", "scaleai", "anysphere", "replit", "xai", "waymo", "spacex",
-    "andurilindustries", "nuro", "aurora", "appliedintuition",
+    # xAI's roles are posted on SpaceX's board, so "spacex" covers both.
+    "cohere", "perplexity", "scaleai", "replit", "waymo", "spacex",
+    "andurilindustries", "nuro", "aurora-operations-inc", "applied",
     # Productivity, fintech, and infrastructure
     "dropbox", "duolingo", "affirm", "block", "brex", "rippling", "chime", "sofi",
     "twilio", "okta", "purestorage", "elastic", "confluent",
     # Quant firms
     "drweng", "optiverus", "flowtraders", "akunacapitaloci", "jumptrading", "imc",
-    "citadelsecurities", "hudsonrivertrading", "twosigma", "towerresearch", "deshaw",
+    "wehrtyou", "towerresearchcapital",
 ]
+# Not listed: Cursor (Anysphere) has no public job board and no open roles right now.
+# Citadel Securities, Two Sigma and D. E. Shaw use their own careers sites with no public
+# job API; their roles still come through the Simplify feed when Simplify lists them.
 
 # Optional nicer names for the Discord message. Anything missing falls back to slug.title().
 DISPLAY = {
     "doordashusa": "DoorDash",
     "gitlab": "GitLab",
-    "hubspot": "HubSpot",
+    "hubspotjobs": "HubSpot",
     "mongodb": "MongoDB",
     "openai": "OpenAI",
     "posthog": "PostHog",
@@ -39,15 +44,13 @@ DISPLAY = {
     "cohere": "Cohere",
     "perplexity": "Perplexity AI",
     "scaleai": "Scale AI",
-    "anysphere": "Cursor (Anysphere)",
     "replit": "Replit",
-    "xai": "xAI",
     "waymo": "Waymo",
-    "spacex": "SpaceX",
+    "spacex": "SpaceX / xAI",
     "andurilindustries": "Anduril",
     "nuro": "Nuro",
-    "aurora": "Aurora Innovation",
-    "appliedintuition": "Applied Intuition",
+    "aurora-operations-inc": "Aurora Innovation",
+    "applied": "Applied Intuition",
     # Productivity, fintech, and infrastructure
     "dropbox": "Dropbox",
     "duolingo": "Duolingo",
@@ -69,11 +72,8 @@ DISPLAY = {
     "akunacapitaloci": "Akuna Capital",
     "jumptrading": "Jump Trading",
     "imc": "IMC Trading",
-    "citadelsecurities": "Citadel Securities",
-    "hudsonrivertrading": "Hudson River Trading",
-    "twosigma": "Two Sigma",
-    "towerresearch": "Tower Research",
-    "deshaw": "D. E. Shaw",
+    "wehrtyou": "Hudson River Trading",
+    "towerresearchcapital": "Tower Research",
 }
 
 INTERN = re.compile(r"\b(intern|internship|co-?op)\b", re.I)
@@ -85,8 +85,7 @@ EXCLUDE = re.compile(
     r"\b(mechanical|electrical|civil|chemical|hardware|manufacturing|sales|"
     r"marketing|finance|legal|recruit|hr)\b", re.I)
 
-MAX_ALERTS = 25  # safety cap per run
-ORDER = ["greenhouse", "lever", "ashby"]
+ORDER = ["greenhouse", "lever", "ashby", "rippling"]
 
 
 def wanted(title, location):
@@ -114,7 +113,15 @@ def fetch(ats, slug):
         r.raise_for_status()
         return [(j["title"], j["jobUrl"], j.get("location", ""), to_epoch(j.get("publishedAt")))
                 for j in r.json()["jobs"] if j.get("isListed", True)]
+    if ats == "rippling":  # Rippling's job board API gives no posting date
+        r = requests.get(f"https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs", timeout=20)
+        r.raise_for_status()
+        return [(j["name"], j["url"], (j.get("workLocation") or {}).get("label", ""), None)
+                for j in r.json()]
     return []
+
+
+_reported_missing = set()
 
 
 def find_jobs(slug, ats_map):
@@ -126,34 +133,43 @@ def find_jobs(slug, ats_map):
             continue
         ats_map[slug] = ats
         return jobs
-    print(f"{slug}: no board found")
+    if slug not in _reported_missing:  # log once per process, not every poll
+        _reported_missing.add(slug)
+        print(f"{slug}: no board found")
     return None
 
 
-state = load_seen()
-first_run = "ats" not in state["seeded"]
-seen = set(state["urls"])
-new = []
+def run(state):
+    """One pass over every board. Updates state in place; sends Discord alerts for new roles."""
+    seen = set(state["urls"])
+    known_boards = set(state["ats_map"])  # boards checked on an earlier pass
+    new = []
 
-for slug in SLUGS:
-    jobs = find_jobs(slug, state["ats_map"])
-    if jobs is None:
-        continue
-    name = DISPLAY.get(slug, slug.title())
-    for title, url, location, posted in jobs:
-        key = norm(url)
-        if key in seen or not wanted(title, location):
+    # Fetch all boards in parallel so a full pass takes seconds, not minutes.
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        results = list(pool.map(lambda s: (s, find_jobs(s, state["ats_map"])), SLUGS))
+
+    for slug, jobs in results:
+        if jobs is None:
             continue
-        seen.add(key)
-        if is_recent_post(posted):
-            new.append((name, title, location, url, posted))
+        name = DISPLAY.get(slug, slug.title())
+        for title, url, location, posted in jobs:
+            key = norm(url)
+            if key in seen or not wanted(title, location):
+                continue
+            seen.add(key)
+            # A board's first pass only records its existing roles, so adding a company
+            # doesn't flood Discord. Undated roles (e.g. Rippling) count as just posted.
+            if slug in known_boards and (posted is None or is_recent_post(posted)):
+                new.append((name, title, location, url, posted))
 
-if not first_run:  # the first run only records what already exists
-    for name, title, location, url, posted in new[:MAX_ALERTS]:
-        notify(name, title, location, url, posted)
-    if len(new) > MAX_ALERTS:
-        notify("More postings", f"{len(new) - MAX_ALERTS} more new roles not shown.", "", None)
+    queue_alerts(state, "direct", new, "Company boards")
+    state["urls"] = list(seen)
+    return len(new)
 
-state["urls"] = list(seen)
-state["seeded"].append("ats")
-save_seen(state)
+
+if __name__ == "__main__":
+    state = load_seen()
+    run(state)
+    flush_alerts(state)
+    save_seen(state)

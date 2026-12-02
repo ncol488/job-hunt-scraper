@@ -1,31 +1,42 @@
 name: job-check
 
+# Each run polls every 60s for ~5h45m (GitHub's job limit is 6h).
+# The cron only makes sure a run is always queued: with the concurrency group below,
+# a triggered run waits until the current one finishes, then takes over right away.
+# GitHub's cron runs late, but that's fine here because it's only a backup trigger.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency: job-check
+concurrency:
+  group: job-check
+  cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
+      # Check out the branch head (not the commit that triggered this run) so a run
+      # that sat queued for hours still starts from the latest seen.json.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
-      - run: python check.py
-        env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-      - run: python check_simplify.py
-        env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
       - run: |
-          git config user.name "bot" && git config user.email "bot@users.noreply.github.com"
-          git add seen.json
-          git commit -m "update seen" || exit 0
-          git push
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+      - run: python poll.py
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          # Optional: a second channel for the slower Simplify feed. Unset = same channel.
+          DISCORD_WEBHOOK_SIMPLIFY: ${{ secrets.DISCORD_WEBHOOK_SIMPLIFY }}
+          POLL_SECONDS: "60"
+          MAX_RUNTIME_SECONDS: "20700"
+          COMMIT_EVERY_SECONDS: "600"
