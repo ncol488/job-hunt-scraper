@@ -1,9 +1,8 @@
 name: job-check
 
-# Each run polls every 60s for ~5h45m (GitHub's job limit is 6h).
-# The cron only makes sure a run is always queued: with the concurrency group below,
-# a triggered run waits until the current one finishes, then takes over right away.
-# GitHub's cron runs late, but that's fine here because it's only a backup trigger.
+# Each run polls every 60s for ~5h45m (GitHub's job limit is 6h) and queues the next run
+# when it starts, so the chain keeps itself going. The cron is only a backup that
+# restarts the chain if it ever breaks (GitHub's cron can be hours late).
 on:
   schedule:
     - cron: "*/30 * * * *"
@@ -11,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # lets each run queue the next one
 
 concurrency:
   group: job-check
@@ -26,6 +26,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+      # Queue the next run now. It waits (concurrency group) until this one ends, then
+      # starts right away, so polling never depends on GitHub's slow cron.
+      - name: Queue next run
+        run: gh workflow run check.yml --ref ${{ github.event.repository.default_branch }}
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
