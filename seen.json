@@ -1371,6 +1371,7 @@
 "https://jobs.ashbyhq.com/spacial/67b76194-6cc0-4d37-a3e3-c21a14ff4a26/application?embed=true",
 "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true",
 "https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true",
+"https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
 "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true",
 "https://jobs.ashbyhq.com/telus-digital/32ee6ede-d3cf-4827-b7af-f8d64f2bca11/application?embed=true",
 "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
@@ -1495,6 +1496,7 @@
 "https://jobs.keysight.com/jobs/55183?icims=1",
 "https://jobs.keysight.com/jobs/56415?icims=1",
 "https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us",
+"https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
 "https://jobs.l3harris.com/job/Bristol-Software-Engineering-Intern-PA-19007/1428452600?ats=successfactors",
 "https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428455100?ats=successfactors",
 "https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-(Carlsbad,-CA)-CA-92009/1444689600?ats=successfactors",
@@ -2460,6 +2462,7 @@
 "https://www.tesla.com/careers/search/job/291555",
 "https://www.tesla.com/careers/search/job/291570",
 "https://www.tesla.com/careers/search/job/291767",
+"https://www.tesla.com/careers/search/job/291830",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8212194",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8286965",
 "https://www.tower-research.com/open-positions?gh_jid=7077280",
@@ -2600,6 +2603,9 @@
 "intel|design verification engineer intern": 1796342729.1114151,
 "pacific defense|software engineer intern": 1796342729.1114151,
 "solidigm|ai software engineer intern": 1796342729.1114151,
-"sonatype|software engineer intern": 1796342788.9149597
+"sonatype|software engineer intern": 1796342788.9149597,
+"tesla|software engineer intern robotaxi": 1796351849.0011694,
+"keysight technologies|machine learning engineer intern": 1796351849.0011694,
+"sunday robotics|robotics systems engineer intern": 1796351849.0011694
 }
 }
