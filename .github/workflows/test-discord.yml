@@ -1,0 +1,23 @@
+name: discord-test
+
+# Manual only: Actions tab -> discord-test -> Run workflow.
+# Sends one sample alert to each Discord channel using the real secrets.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python test_discord.py
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK_SIMPLIFY: ${{ secrets.DISCORD_WEBHOOK_SIMPLIFY }}
