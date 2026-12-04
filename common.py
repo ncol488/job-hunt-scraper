@@ -120,7 +120,9 @@ def flush_alerts(state):
         batch, rest = mine[:ROLES_PER_MESSAGE], mine[ROLES_PER_MESSAGE:]
         if batch:
             sent = post(channel, _message([g for _, g in batch]))
-            if sent is False:  # Discord unreachable: try again next pass
+            print(f"{time.strftime('%H:%M:%S')} discord {channel}: {len(batch)} role(s) -> "
+                  f"{ {True: 'sent', False: 'failed, will retry', None: 'rejected'}[sent] }")
+            if sent is False:  # Discord unreachable or webhook broken: try again next pass
                 rest = mine
             else:  # sent, or rejected as malformed (retrying wouldn't help)
                 for k, _ in batch:
@@ -179,6 +181,13 @@ def post(channel, payload):
         if r.status_code >= 500:
             time.sleep(2)
             continue
+        if r.status_code in (401, 403, 404):  # the webhook URL itself is wrong or deleted
+            if WEBHOOKS[channel] != WEBHOOKS["direct"]:
+                print(f"discord {channel} webhook is invalid ({r.status_code}); "
+                      "sending to the main channel instead. Check the DISCORD_WEBHOOK_SIMPLIFY secret.")
+                return post("direct", payload)
+            print(f"discord main webhook is invalid ({r.status_code}). Check the DISCORD_WEBHOOK secret.")
+            return False  # keep the roles queued until the webhook is fixed
         print(f"discord rejected message ({r.status_code}): {r.text[:200]}")
         return None
     return False
