@@ -564,9 +564,20 @@
 "https://careers.roblox.com/jobs/8072713?gh_jid=8072713",
 "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
 "https://careers.safran-dsi.com/job/Bedford-Software-Engineering-Internship-NH-03110/1440599100?ats=successfactors",
+"https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-(Jan-June-'27)-MA-01810/1431943000?ats=successfactors",
 "https://careers.skyworksinc.com/job/Austin-Co-Op-TX-78702/1431937600?ats=successfactors",
+"https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431936000?ats=successfactors",
 "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900?ats=successfactors",
+"https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500?ats=successfactors",
+"https://careers.skyworksinc.com/job/Chandler-Test-Engineering-Intern-MN-85226/1444336900?ats=successfactors",
 "https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300?ats=successfactors",
+"https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern-NC-27409/1444250500?ats=successfactors",
+"https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600?ats=successfactors",
+"https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900?ats=successfactors",
+"https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500?ats=successfactors",
+"https://careers.skyworksinc.com/job/Irvine-Agentic-Mixed-Signal-Verification-Platform-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1433417400?ats=successfactors",
+"https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600?ats=successfactors",
+"https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000?ats=successfactors",
 "https://careers.trccompanies.com/jobs/26840?icims=1",
 "https://careers.veeva.com/job/4df9c2ca-d702-4d41-af82-290deff66564/intern-software-engineer-summer-2026-pleasanton-ca",
 "https://careers.viasat.com/jobs/10478?icims=1&lang=en-us",
@@ -991,6 +1002,7 @@
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140",
+"https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Solutions-PhD-Intern-New-2027_JR0287314",
@@ -2594,6 +2606,8 @@
 },
 "pending": [],
 "recent_roles": {
-"kla|software engineer intern": 1796513755.4722736
+"kla|software engineer intern": 1796513755.4722736,
+"intel|gpu compiler engineer intern": 1796555000.8128867,
+"skyworks|test engineer intern": 1796555000.8128867
 }
 }
