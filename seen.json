@@ -915,6 +915,7 @@
 "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611",
 "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506970",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008230",
+"https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009194",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010048",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010099",
@@ -2693,7 +2694,6 @@
 },
 "pending": [],
 "recent_roles": {
-"samsung|generative ai software engineer intern": 1796717187.4716878,
 "medpace|software development co op": 1796744132.1465518,
 "innovative defense technologies|ai software engineer intern": 1796745951.5584507,
 "innovative defense technologies|tactical software engineer intern": 1796745951.5584507,
@@ -2729,6 +2729,7 @@
 "generac|software engineer co op": 1796776444.4624918,
 "geico|tdp software and ai intern": 1796776444.4624918,
 "samsung research america|machine learning research engineer intern ai agent security": 1796783763.527467,
-"acquired data solutions|test integration engineer intern": 1796801746.7370365
+"acquired data solutions|test integration engineer intern": 1796801746.7370365,
+"emerson electric|cloud software engineer intern": 1796803532.1404157
 }
 }
