@@ -1804,6 +1804,7 @@
 "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
 "https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us",
 "https://jobs.uhsinc.com/jobs/367247?icims=1",
+"https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us",
 "https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Software-Engineering/31931",
 "https://johndeere.eightfold.ai/careers/job/137483990019",
 "https://johndeere.eightfold.ai/careers/job/137483990265",
@@ -2108,6 +2109,7 @@
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Summer-2027-Internship---RFIC-Design-Engineer_R70731",
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950",
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631",
+"https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
 "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---AI-ML-Biomedical-Imaging-and-Computational-Pathology---Intern_R423515",
 "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812",
 "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
@@ -2484,6 +2486,7 @@
 "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454",
 "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456",
 "https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367",
+"https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
 "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
 "https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1838552-e606-4247-a3ce-2ce25d11e732",
 "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Auburn-Hills-Michigan-US/Intern---Validation-Engineering_R00261307",
@@ -2747,9 +2750,6 @@
 },
 "pending": [],
 "recent_roles": {
-"persona ai|data collection engineer intern": 1796833984.8798566,
-"persona ai|reinforcement learning engineer intern": 1796833984.8798566,
-"persona ai|perception engineer intern": 1796833984.8798566,
 "waymo|2027 summer intern bs infrastructure software engineer simulation": 1796845145.1407025,
 "booz allen|software developer intern": 1796859384.7170942,
 "amazon|robotics software development engineer intern": 1796859384.7170942,
@@ -2782,6 +2782,9 @@
 "draper|software engineering intern": 1796918826.8183873,
 "leidos|fgpa engineer intern": 1796918826.8183873,
 "clearedge|software engineer intern artificial intelligence machine learning": 1796918826.8183873,
-"royal bank of canada|wealth management technology developer intern": 1796918826.8183873
+"royal bank of canada|wealth management technology developer intern": 1796918826.8183873,
+"motorola solutions|embedded software intern": 1796920395.642469,
+"walmart|corporate intern apd automation engineer": 1796920395.642469,
+"universal health services|software engineer intern": 1796920395.642469
 }
 }
