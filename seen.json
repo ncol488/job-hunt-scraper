@@ -609,6 +609,7 @@
 "https://careers.veeva.com/job/4df9c2ca-d702-4d41-af82-290deff66564/intern-software-engineer-summer-2026-pleasanton-ca",
 "https://careers.viasat.com/jobs/10478?icims=1&lang=en-us",
 "https://careers.viasat.com/jobs/12557?icims=1&lang=en-us",
+"https://careers.viasat.com/jobs/13019?icims=1&lang=en-us",
 "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Computer-Engineering-Software-Engineering-NC/1422595200?ats=successfactors",
 "https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Computer-Engineering-Software-Engineering-SC-29730/1425163200?ats=successfactors",
 "https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Software-Engineering-OR/1442826200?ats=successfactors",
@@ -719,6 +720,8 @@
 "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
 "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
 "https://daycos.bamboohr.com/careers/32",
+"https://dfx5hq.bamboohr.com/careers/67",
+"https://dfx5hq.bamboohr.com/careers/69",
 "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Software-Engineering---Summer-2027-Corporate-Internship_202608792-1",
 "https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553",
 "https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559",
@@ -1269,6 +1272,7 @@
 "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
 "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
 "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+"https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
 "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
 "https://job-boards.greenhouse.io/studentinternships/jobs/4455610009",
 "https://job-boards.greenhouse.io/studentprogram/jobs/5217883007",
@@ -1839,6 +1843,7 @@
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642954",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151",
 "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
 "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
@@ -2652,6 +2657,7 @@
 "https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4",
 "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
 "https://xradar.bamboohr.com/careers/203",
+"https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626",
 "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
 "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
 "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630",
@@ -2732,8 +2738,6 @@
 },
 "pending": [],
 "recent_roles": {
-"generac|software engineer co op": 1796776444.4624918,
-"geico|tdp software and ai intern": 1796776444.4624918,
 "samsung research america|machine learning research engineer intern ai agent security": 1796783763.527467,
 "acquired data solutions|test integration engineer intern": 1796801746.7370365,
 "emerson electric|cloud software engineer intern": 1796803532.1404157,
@@ -2767,6 +2771,10 @@
 "general dynamics mission systems|software intern engineer for crypto and cross domain solutions": 1796861243.030936,
 "general dynamics mission systems|software engineer intern": 1796861303.2758496,
 "nlight|software engineer intern": 1796861303.2758496,
-"general dynamics mission systems|engineer intern": 1796861303.2758496
+"general dynamics mission systems|engineer intern": 1796861303.2758496,
+"dfx5|ai engineer intern": 1796862804.3789394,
+"dfx5|aws developer intern": 1796862804.3789394,
+"smartsheet|software engineer intern agent engineering": 1796862804.3789394,
+"viasat|full stack software engineer intern": 1796862804.3789394
 }
 }
