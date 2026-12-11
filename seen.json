@@ -68,6 +68,7 @@
 "https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
 "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
 "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+"https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
 "https://amazon.jobs/en/jobs/3188438/software-development-engineer-apprentice-military-veterans",
 "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357",
 "https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Algorithm-Engineer-Intern_JR100359",
@@ -996,6 +997,7 @@
 "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625",
 "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Design-Engineer-Intern_1214180",
 "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Engineer-Intern_1216555",
+"https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
 "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Firmware-Engineering-Intern_1214254",
 "https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false",
 "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
@@ -2788,7 +2790,6 @@
 },
 "pending": [],
 "recent_roles": {
-"crane co|test engineer intern": 1796871983.9553978,
 "untillabs|robotics software intern": 1796873737.8565152,
 "johnson controls|software engineer intern": 1796918826.8183873,
 "draper|software engineering intern": 1796918826.8183873,
@@ -2829,6 +2830,8 @@
 "general dynamics information technology|artificial intelligence machine learning associate intern": 1796949316.482486,
 "general dynamics information technology|cloud developer intern": 1796949376.4532626,
 "booz allen|systems engineer intern": 1796956768.5149527,
-"hologic|software engineer co op": 1796956768.5149527
+"hologic|software engineer co op": 1796956768.5149527,
+"amazon|asic engineer intern": 1796958269.020618,
+"hewlett packard enterprise|cloud developer intern": 1796958269.020618
 }
 }
