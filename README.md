@@ -11,9 +11,9 @@ An automated GitHub Actions scraper that monitors **Greenhouse**, **Lever**, **A
 - **Smart Filtering:**
   - **Roles:** Matches software engineering, backend, frontend, full-stack, mobile, ML, data, security, infrastructure, and devops internships/co-ops while filtering out non-software roles (mechanical, electrical, hardware, sales, marketing, etc.).
   - **Locations:** Filters for US states, Canadian provinces, major North American tech hubs, and remote roles.
-- **Freshness:** Alerts only for postings dated within the past seven days. Undated postings (Rippling boards) alert when first detected.
+- **Freshness:** Company-board roles alert only if posted within the last 6 hours; Simplify roles within the last 7 days, since Simplify lists roles late (`MAX_AGE_HOURS` in `common.py`). Older ones are recorded silently. Lever and Rippling roles, whose boards give no reliable publish time, alert when first detected.
 - **Flood Protection:**
-  - **One alert per role:** the same company + title across several cities or both sources becomes one alert listing every link, and isn't repeated for 24 hours.
+  - **One alert per role, never in both channels:** the same job (matched by its job ID, or by company + title with names like "IMC Trading"/"IMC" treated as the same) becomes one alert listing every city. Once alerted in either channel, it isn't posted again for 10 days, so a role already in the main channel never shows up later in the Simplify channel.
   - **Silent seeding per board:** a newly added company's existing roles are recorded without alerts; only roles posted after that are sent.
   - **Batched messages:** each pass sends at most one Discord message per channel, holding up to 10 roles. Extra roles wait for the next pass instead of being dropped.
   - **Lost-history guard:** if one pass finds more than 50 new roles (usually a reset `seen.json`), they're recorded silently and a single warning is posted.

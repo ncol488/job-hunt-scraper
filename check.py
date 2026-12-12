@@ -105,8 +105,9 @@ def fetch(ats, slug):
     if ats == "lever":
         r = requests.get(f"https://api.lever.co/v0/postings/{slug}?mode=json", timeout=20)
         r.raise_for_status()
-        return [(j["text"], j["hostedUrl"], (j.get("categories") or {}).get("location", ""),
-                 to_epoch(j.get("createdAt")))
+        # Lever's createdAt is when the job was created, often days before it went public,
+        # so it's left out: a role new to us is treated as just posted ("just detected").
+        return [(j["text"], j["hostedUrl"], (j.get("categories") or {}).get("location", ""), None)
                 for j in r.json()]
     if ats == "ashby":
         r = requests.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}", timeout=20)
@@ -159,7 +160,7 @@ def run(state):
                 continue
             seen.add(key)
             # A board's first pass only records its existing roles, so adding a company
-            # doesn't flood Discord. Undated roles (e.g. Rippling) count as just posted.
+            # doesn't flood Discord. Undated roles (Lever, Rippling) count as just posted.
             if slug in known_boards and (posted is None or is_recent_post(posted)):
                 new.append((name, title, location, url, posted))
 

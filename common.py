@@ -11,7 +11,13 @@ WEBHOOKS = {
 }
 ROLES_PER_MESSAGE = 10        # Discord allows 10 embeds per message; extra roles wait for the next pass
 FLOOD_LIMIT = 50              # more new roles than this in one pass means seen.json was probably lost
-REPEAT_WINDOW = 24 * 60 * 60  # don't re-alert the same company + title (another city or source) for 24h
+# Once a role is alerted, the same role (another city, or the other source) isn't alerted again
+# for 10 days. Simplify often lists a role days after the company posts it.
+REPEAT_WINDOW = 10 * 24 * 60 * 60
+# Only alert roles posted within this many hours; older ones are recorded silently.
+# Company boards: by 6h you're no longer early, and old roles would bury fresh ones.
+# Simplify: it lists roles hours or days after they're posted, so it gets a wider window.
+MAX_AGE_HOURS = {"direct": 6, "simplify": 7 * 24}
 
 STATE_CODES = (
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ "
@@ -47,12 +53,12 @@ def to_epoch(value):
         return None
 
 
-def is_recent_post(value):
+def is_recent_post(value, channel="direct"):
     posted = to_epoch(value)
     if posted is None:
         return False
     age = time.time() - posted
-    return 0 <= age <= 7 * 24 * 60 * 60
+    return -300 <= age <= MAX_AGE_HOURS[channel] * 60 * 60  # small allowance for clock skew
 
 
 def norm(url):
@@ -79,10 +85,51 @@ def save_seen(state):
     SEEN_FILE.write_text(json.dumps(state, indent=0))
 
 
-def role_key(company, title):
-    """Same company + same title = same role, whatever the city or source."""
-    clean = lambda t: re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
-    return f"{clean(company)}|{clean(title)}"
+_COMPANY_FILLER = re.compile(
+    r"\b(the|inc|llc|ltd|corp|corporation|company|co|technologies|technology|trading|securities|"
+    r"capital|group|holdings|labs)\b")
+_TITLE_FILLER = re.compile(r"\b(summer|fall|autumn|winter|spring|20\d\d)\b")
+
+
+def _clean(text):
+    return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
+
+
+def company_keys(name):
+    """Every name a company might go by: "SpaceX / xAI" -> {spacex, xai}, "IMC Trading" -> {imc}."""
+    keys = set()
+    for part in re.split(r"[/|()]", name or ""):
+        cleaned = _clean(part)
+        key = _COMPANY_FILLER.sub(" ", cleaned).replace(" ", "") or cleaned.replace(" ", "")
+        if key:
+            keys.add(key)
+    return keys
+
+
+def title_key(title):
+    """"Software Engineer Internship - Summer 2027" and "Software Engineer Intern" match."""
+    t = re.sub(r"\binternship\b", "intern", _clean(title))
+    return re.sub(r"\s+", " ", _TITLE_FILLER.sub(" ", t)).strip()
+
+
+def job_id(url):
+    """The job's ID on its hiring system, so the same job matches even under a different URL."""
+    for pattern in (r"gh_jid=(\d+)", r"greenhouse\.io/[^/]+/jobs/(\d+)",
+                    r"greenhouse\.io/embed/job_app\?(?:.*&)?token=(\d+)",
+                    r"(?:lever\.co|ashbyhq\.com|ats\.rippling\.com)/[^?#]*?([0-9a-f]{8}-[0-9a-f-]{27})"):
+        m = re.search(pattern, url or "", re.I)
+        if m:
+            return m.group(1).lower()
+    return None
+
+
+def role_keys(item):
+    """Keys that identify a queued role: company + title (per company alias), plus its job ID."""
+    keys = {f"{c}|{title_key(item['title'])}" for c in company_keys(item["company"])}
+    jid = job_id(item["url"])
+    if jid:
+        keys.add(f"id:{jid}")
+    return keys
 
 
 def queue_alerts(state, channel, postings, source):
@@ -102,31 +149,45 @@ def queue_alerts(state, channel, postings, source):
 
 
 def flush_alerts(state):
-    """Send queued roles: one alert per role, up to ROLES_PER_MESSAGE roles per message."""
+    """Send queued roles: one alert per role, up to ROLES_PER_MESSAGE roles per message.
+
+    A role already alerted in the last REPEAT_WINDOW, in either channel, is dropped.
+    """
     now = time.time()
     recent = {k: t for k, t in state["recent_roles"].items() if now - t < REPEAT_WINDOW}
 
-    groups = {}  # role key -> queued postings for it (every city, every source)
+    groups = []  # [keys, postings]: the same role's postings (every city, every source)
     for item in state["pending"]:
-        k = role_key(item["company"], item["title"])
-        if k not in recent:  # already alerted recently: drop the duplicate
-            groups.setdefault(k, []).append(item)
+        if item["posted"] and not is_recent_post(item["posted"], item["channel"]):
+            continue  # waited in the queue (cap or Discord outage) until it got too old
+        keys = role_keys(item)
+        if keys & recent.keys():
+            continue  # already alerted: don't post it again in either channel
+        for group in groups:
+            if group[0] & keys:
+                group[0] |= keys
+                group[1].append(item)
+                break
+        else:
+            groups.append([keys, [item]])
 
     leftover = []
     for channel in WEBHOOKS:
-        # A role found by both sources goes to the direct channel.
-        mine = [(k, g) for k, g in groups.items()
+        # A role found by both sources goes to the direct (main) channel.
+        mine = [(keys, g) for keys, g in groups
                 if ("direct" if any(i["channel"] == "direct" for i in g) else "simplify") == channel]
         batch, rest = mine[:ROLES_PER_MESSAGE], mine[ROLES_PER_MESSAGE:]
         if batch:
-            sent = post(channel, _message([g for _, g in batch]))
+            # Company-board postings first, so the card shows their name, title and link.
+            sent = post(channel, _message([sorted(g, key=lambda i: i["channel"] != "direct")
+                                           for _, g in batch]))
             print(f"{time.strftime('%H:%M:%S')} discord {channel}: {len(batch)} role(s) -> "
                   f"{ {True: 'sent', False: 'failed, will retry', None: 'rejected'}[sent] }")
             if sent is False:  # Discord unreachable or webhook broken: try again next pass
                 rest = mine
             else:  # sent, or rejected as malformed (retrying wouldn't help)
-                for k, _ in batch:
-                    recent[k] = now
+                for keys, _ in batch:
+                    recent.update(dict.fromkeys(keys, now))
         for _, g in rest:
             leftover.extend(g)
 

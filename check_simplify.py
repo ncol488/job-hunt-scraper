@@ -36,7 +36,7 @@ def run(state):
             continue
         seen.add(key)
         posted = to_epoch(listing.get("date_posted"))
-        if is_recent_post(posted):
+        if is_recent_post(posted, "simplify"):
             recent.append((listing, posted))
 
     if not first_run:  # the first run only records what already exists
