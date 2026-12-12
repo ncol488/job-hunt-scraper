@@ -880,6 +880,7 @@
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859",
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+"https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1",
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1",
 "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275",
@@ -2741,6 +2742,7 @@
 "https://www.tesla.com/careers/search/job/291830",
 "https://www.tesla.com/careers/search/job/292179",
 "https://www.tesla.com/careers/search/job/292388",
+"https://www.tesla.com/careers/search/job/292724",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8212194",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8286965",
 "https://www.tower-research.com/open-positions?gh_jid=7077280",
@@ -2833,8 +2835,6 @@
 },
 "pending": [],
 "recent_roles": {
-"amazon|asic engineer intern": 1796958269.020618,
-"hewlett packard enterprise|cloud developer intern": 1796958269.020618,
 "adobe|design engineer intern": 1796976269.157114,
 "tiktok|machine learning engineer project intern global monetization product and technology": 1796978199.90121,
 "tiktok|machine learning engineer intern tiktok privacy and security": 1796978199.90121,
@@ -2869,6 +2869,7 @@
 "carmax|software engineering ai intern": 1797033906.0312333,
 "zebra technologies|software engineer intern": 1797033906.0312333,
 "analog devices|design evaluation engineer intern": 1797035704.3902726,
-"general dynamics information technology|artificial intelligence machine learning associate intern": 1797042989.6256578
+"general dynamics information technology|artificial intelligence machine learning associate intern": 1797042989.6256578,
+"tesla|product engineer intern applications engineering": 1797044599.543849
 }
 }
