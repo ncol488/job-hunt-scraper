@@ -96,6 +96,7 @@
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Analog-Design-Engineer-Intern_R265297",
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555",
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1",
+"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483",
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mixed-Signal-Engineer-Intern_R265299",
 "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Product-Engineer--Product-Development--Intern_R265302",
@@ -1871,6 +1872,7 @@
 "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
 "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2641772-2",
@@ -2830,17 +2832,6 @@
 },
 "pending": [],
 "recent_roles": {
-"ralliant|silicon photonics engineer intern": 1796949316.482486,
-"leidos|software engineer intern": 1796949316.482486,
-"ralliant|quantum sensing engineer intern summer 2027": 1796949316.482486,
-"royal bank of canada|machine learning software engineer co op": 1796949316.482486,
-"royal bank of canada|software developer co op": 1796949316.482486,
-"formfactor|automation software engineer intern": 1796949316.482486,
-"general dynamics information technology|software development intern": 1796949316.482486,
-"micron technology|dram product engineer intern": 1796949316.482486,
-"micron technology|design engineer intern": 1796949316.482486,
-"general dynamics information technology|artificial intelligence machine learning associate intern": 1796949316.482486,
-"general dynamics information technology|cloud developer intern": 1796949376.4532626,
 "booz allen|systems engineer intern": 1796956768.5149527,
 "hologic|software engineer co op": 1796956768.5149527,
 "amazon|asic engineer intern": 1796958269.020618,
@@ -2877,6 +2868,7 @@
 "carmax|software engineer intern hr platform": 1797033844.4567406,
 "carmax|software engineer intern pay platform": 1797033844.4567406,
 "carmax|software engineering ai intern": 1797033906.0312333,
-"zebra technologies|software engineer intern": 1797033906.0312333
+"zebra technologies|software engineer intern": 1797033906.0312333,
+"analog devices|design evaluation engineer intern": 1797035704.3902726
 }
 }
