@@ -158,6 +158,9 @@
 "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply",
 "https://apply.workable.com/botpress/j/16C68A50A7/apply",
 "https://apply.workable.com/botpress/j/9B3CB646E8/apply",
+"https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
+"https://apply.workable.com/coldquanta/j/762CA7A812/apply",
+"https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
 "https://apply.workable.com/coldquanta/j/EB77DE8198/apply",
 "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
 "https://apply.workable.com/digital-control/j/AB9A181560/apply",
@@ -2181,6 +2184,7 @@
 "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering--12-Months-_JR26091053-1",
 "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
 "https://mariastechnology.bamboohr.com/careers/27",
+"https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399",
 "https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146",
 "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
 "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Firmware-Engineer-Intern---Winter-2027_2604738",
@@ -2506,6 +2510,8 @@
 "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482",
 "https://smule.bamboohr.com/careers/30",
 "https://smule.bamboohr.com/careers/31",
+"https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+"https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
 "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Folsom-CA/Software-Engineering-Intern--Summer-2027-_R0030761-1",
 "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Firmware-Engineer-Intern--Summer-2027-_R0031233",
 "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
@@ -3016,6 +3022,10 @@
 "commonwealthofmassachusetts|gis ai data engineer co op": 1797294836.8339648,
 "airbus|engineering applications developer intern": 1797302156.1554759,
 "celestica|ai agent developer and sales enablement intern growth enablement commercial excellence": 1797304015.8972752,
-"ametek|fpga engineer intern": 1797304015.8972752
+"ametek|fpga engineer intern": 1797304015.8972752,
+"infleqtion|software engineer intern": 1797314726.9683204,
+"snap|software engineer intern": 1797314726.9683204,
+"infleqtion|test automation engineer intern": 1797314726.9683204,
+"snap|machine learning engineer intern": 1797314726.9683204
 }
 }
