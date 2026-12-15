@@ -1440,6 +1440,7 @@
 "https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5/application?embed=true",
 "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634/application",
 "https://jobs.ashbyhq.com/agzen/4cff4edd-3e9a-4ea1-8138-80c7241a2d3a/application?embed=true",
+"https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true",
 "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037/application?embed=true",
 "https://jobs.ashbyhq.com/allen-control-systems/ed5c58a7-6a3c-474b-aa07-43ff2051cb5c/application?embed=true",
 "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
@@ -1973,6 +1974,7 @@
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642954",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151",
+"https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1",
 "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
 "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
 "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044",
@@ -2698,6 +2700,7 @@
 "https://www.biodesix.com/careers/current-openings?gh_jid=4485410009",
 "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
 "https://www.burns-group.com/careers/current-openings?gh_jid=4467848009",
+"https://www.businessolver.com/careers/openings?gh_jid=8487756",
 "https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-us",
 "https://www.citadel.com/careers/details/software-engineer-intern-us",
 "https://www.citadelsecurities.com/careers/details/quantitative-research-engineer-phd-intern-us",
@@ -3055,6 +3058,10 @@
 "id:4525981009": 1797352366.7343645,
 "scotiabank|gbm trade floor technology consultant full stack developer co op intern": 1797363295.9967117,
 "meta|research science intern optimization and ml": 1797363295.9967117,
-"meta|optical engineer intern ar display engines": 1797363295.9967117
+"meta|optical engineer intern ar display engines": 1797363295.9967117,
+"id:210a7893-d9e1-4f75-9efb-cbe7879ed018": 1797365086.3929431,
+"airspaceintelligence|software engineer intern": 1797365086.3929431,
+"id:8487756": 1797365086.3929431,
+"businessolver|software engineer intern": 1797365086.3929431
 }
 }
