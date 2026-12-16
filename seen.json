@@ -1140,6 +1140,7 @@
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Solutions-PhD-Intern-New-2027_JR0287314",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000",
+"https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
 "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525",
 "https://intercept.bamboohr.com/careers/49",
 "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/PhD-Intern--Wireless---AI-ML-_REQ26-1174",
@@ -1737,6 +1738,7 @@
 "https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us",
 "https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us",
 "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+"https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us",
 "https://jobs.l3harris.com/job/Bristol-Software-Engineering-Intern-PA-19007/1428452600?ats=successfactors",
 "https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428455100?ats=successfactors",
 "https://jobs.l3harris.com/job/Carlsbad-Software-Engineering-Intern-(Carlsbad,-CA)-CA-92009/1444689600?ats=successfactors",
@@ -2269,6 +2271,7 @@
 "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
 "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
 "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510",
+"https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
 "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379",
 "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
 "https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern",
@@ -3115,6 +3118,9 @@
 "id:bd9e3402-4d7f-48ad-8ce8-febb81364b56": 1797388440.520246,
 "id:bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0": 1797388440.520246,
 "id:6290647004": 1797421052.5241935,
-"keyfactor|software development intern analytics ai": 1797421052.5241935
+"keyfactor|software development intern analytics ai": 1797421052.5241935,
+"keysight|application engineer intern": 1797437204.6306741,
+"intel|cpu physical design engineer intern": 1797437204.6306741,
+"cencora|it software development intern": 1797437204.6306741
 }
 }
