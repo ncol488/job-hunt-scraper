@@ -1314,6 +1314,7 @@
 "https://job-boards.greenhouse.io/muonspace/jobs/5266679007",
 "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
 "https://job-boards.greenhouse.io/nasdaq/jobs/4453620009",
+"https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005",
 "https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007",
 "https://job-boards.greenhouse.io/nex/jobs/5421056008",
 "https://job-boards.greenhouse.io/nisc/jobs/8092699",
@@ -1762,6 +1763,7 @@
 "https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1412926700?ats=successfactors",
 "https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1442671200?ats=successfactors",
 "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1430129400?ats=successfactors",
+"https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1430130200?ats=successfactors",
 "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-(Waterdown,-CAN)-ON-L9H-0C5/1432400300?ats=successfactors",
 "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392/apply",
 "https://jobs.lever.co/CesiumAstro/96e97f22-a5b2-4e95-af84-b4f765343663/apply",
@@ -1772,6 +1774,7 @@
 "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c/apply",
 "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4/apply",
 "https://jobs.lever.co/acronaviation/19dbac7d-b4fb-4d21-9247-dc610bf55fed/apply",
+"https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply",
 "https://jobs.lever.co/camstex/b4aac4f1-7f7e-4851-948b-bb61a30bc4d9/apply",
 "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply",
 "https://jobs.lever.co/crestoperations/e012721c-e731-483d-a4e3-1a240c48bfbd/apply",
@@ -2232,6 +2235,7 @@
 "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941",
 "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094",
 "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR113469",
+"https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137",
 "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993",
 "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452",
 "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111814",
@@ -2742,6 +2746,7 @@
 "https://www.metacareers.com/jobs/1125383989877928",
 "https://www.metacareers.com/jobs/1165674205921515",
 "https://www.metacareers.com/jobs/1209043004893414",
+"https://www.metacareers.com/jobs/1468763265366666",
 "https://www.metacareers.com/jobs/1482835147112669",
 "https://www.metacareers.com/jobs/1624891432439039",
 "https://www.metacareers.com/jobs/1648122343381284",
@@ -3082,6 +3087,12 @@
 "instacart|machine learning engineer phd intern": 1797370140.383144,
 "id:8487972": 1797370140.383144,
 "instacart|machine learning phd intern economics": 1797370140.383144,
-"nokia|trx engineer co op": 1797377824.0476046
+"nokia|trx engineer co op": 1797377824.0476046,
+"id:0e8e9262-0597-4068-ac9d-42d06664fff9": 1797379620.30804,
+"brightmachines|robotics engineer intern": 1797379620.30804,
+"id:4764895005": 1797379620.30804,
+"neptunemedical|fpga and embedded vision engineer co op": 1797379620.30804,
+"meta|optical engineer intern display systems engineering": 1797379620.30804,
+"micron|ate test engineer intern dram": 1797379620.30804
 }
 }
