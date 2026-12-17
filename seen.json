@@ -1936,6 +1936,7 @@
 "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000?ats=successfactors",
 "https://jobs.paccar.com/job/Chillicothe-Data-Engineering-Intern-OH-45601-8829/1456138333?ats=successfactors",
 "https://jobs.paccar.com/job/Kirkland-Summer-2027-Application-Developer-Intern-(OH)-WA-98033/1451927133?ats=successfactors",
+"https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833?ats=successfactors",
 "https://jobs.paccar.com/job/Sunnyvale-2027-Spring-Internship-Vehicle-Software-Integration-Engineer-CA-94089/1459888133?ats=successfactors",
 "https://jobs.republicfinance.com/jobs/15411?icims=1&lang=en-us",
 "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017?ats=successfactors",
@@ -2320,6 +2321,7 @@
 "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20125",
 "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
 "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/AI-Developer-Intern_R-1756",
+"https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Software-Engineer-Intern---Summer-2027_R68679",
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
@@ -3259,6 +3261,8 @@
 "nokia|applied ai ml research solutions intern": 1797536240.030878,
 "oregonstateuniversity|student linux foundation vendor firmware service web developer intern cass software development group": 1797536240.030878,
 "bostondynamics|systems test engineer intern": 1797538140.250646,
-"intuitivesurgical|software engineer intern": 1797538140.250646
+"intuitivesurgical|software engineer intern": 1797538140.250646,
+"monolithicpowersystems|ios ipados engineer intern": 1797539760.287783,
+"paccar|software development intern": 1797539760.287783
 }
 }
