@@ -1250,6 +1250,7 @@
 "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
 "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009",
 "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
+"https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
 "https://job-boards.greenhouse.io/amca/jobs/4425120009",
 "https://job-boards.greenhouse.io/amperesand/jobs/4409254009",
 "https://job-boards.greenhouse.io/amperesand/jobs/4465899009",
@@ -1351,6 +1352,7 @@
 "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
 "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
 "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
+"https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
 "https://job-boards.greenhouse.io/foundenergy/jobs/4719227006",
 "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003",
 "https://job-boards.greenhouse.io/fspco-op012325/jobs/8911276002",
@@ -2491,6 +2493,7 @@
 "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
 "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
 "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
+"https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
 "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
 "https://prospectequities.applytojob.com/apply/XTbzSAcNtg/Backend-Frontend-Developer-Intern",
 "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Key-West-FL/R-D-Engineer-Intern_REQ_0000083331",
@@ -2935,6 +2938,7 @@
 "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
 "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
 "https://www.riverlane.com/jobs?gh_jid=5010283101",
+"https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
 "https://www.sagesure.com/careers/current-job-openings?gh_jid=4719517006",
 "https://www.sagesure.com/careers/current-job-openings?gh_jid=4719520006",
 "https://www.sagesure.com/careers/current-job-openings?gh_jid=4719536006",
@@ -3381,6 +3385,13 @@
 "amazon|junior software development engineer intern": 1797638931.6526759,
 "amazon|junior software development engineer intern junior developer program": 1797638931.6526759,
 "id:67d59485-3586-43cf-9889-65e0b7615064": 1797638931.6526759,
-"apex|software engineering intern fpga": 1797638931.6526759
+"apex|software engineering intern fpga": 1797638931.6526759,
+"id:8187334": 1797640430.08924,
+"rubrik|software engineer intern": 1797640430.08924,
+"id:8228749003": 1797640430.08924,
+"forwardnetworks|ui engineer intern": 1797640430.08924,
+"proofpoint|software engineer intern": 1797640430.08924,
+"ambiq|mcu software security intern": 1797640430.08924,
+"id:4469944009": 1797640430.08924
 }
 }
