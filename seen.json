@@ -1908,6 +1908,7 @@
 "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply",
 "https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply",
 "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
+"https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply",
 "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
 "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
 "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
@@ -2587,6 +2588,7 @@
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
+"https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
 "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
 "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
 "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
@@ -2713,6 +2715,7 @@
 "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1",
 "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
 "https://ssicorporate.bamboohr.com/careers/101",
+"https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1",
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272",
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
@@ -3410,6 +3413,10 @@
 "abbvie|business technology solutions intern data software engineering undergraduate": 1797809735.8193865,
 "copart|software engineer intern": 1797867421.1392698,
 "motional|engineer intern infrastructure data foundry": 1797869232.696999,
-"id:8238599003": 1797869232.696999
+"id:8238599003": 1797869232.696999,
+"puris|software engineer intern": 1797881637.573316,
+"newwesternacquisitions|software development intern": 1797881637.573316,
+"id:541870bd-a966-4a49-84cb-b9302f2358b0": 1797881637.573316,
+"statestreet|software engineer ai engineering technology intern": 1797881637.573316
 }
 }
