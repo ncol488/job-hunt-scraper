@@ -3087,6 +3087,7 @@
 "https://www.tesla.com/careers/search/job/293401",
 "https://www.tesla.com/careers/search/job/293427",
 "https://www.tesla.com/careers/search/job/293527",
+"https://www.tesla.com/careers/search/job/293543",
 "https://www.tesla.com/careers/search/job/293546",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8212194",
 "https://www.tower-research.ca/postes-vacants?gh_jid=8286965",
@@ -3180,7 +3181,6 @@
 },
 "pending": [],
 "recent_roles": {
-"tesla|product engineer intern applications engineering": 1797044599.543849,
 "id:8d28627e-0828-4acc-833d-cf53c4cce31f": 1797118519.695948,
 "terranova|embedded systems engineer intern": 1797118519.695948,
 "royalbankofcanada|developer co op software developer": 1797235387.147821,
@@ -3465,6 +3465,7 @@
 "seagate|generative ai machine learning engineer intern": 1797906936.4003496,
 "seagate|physical intelligence engineer intern": 1797906936.4003496,
 "seagate|advanced signal processing and embedded engineer intern": 1797906936.4003496,
-"boschhomecomfort|ai ml foundation models intern": 1797906995.8788412
+"boschhomecomfort|ai ml foundation models intern": 1797906995.8788412,
+"tesla|software engineer intern integration tools": 1797908737.4387765
 }
 }
