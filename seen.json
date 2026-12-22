@@ -1786,6 +1786,7 @@
 "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
 "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135",
 "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
+"https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780",
 "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123",
 "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3805",
 "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902",
@@ -2110,6 +2111,7 @@
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+"https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642954",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
 "https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151",
@@ -2462,6 +2464,7 @@
 "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
 "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793",
 "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
+"https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
 "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
 "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
 "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294",
@@ -2594,6 +2597,7 @@
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501298",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240",
+"https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4619793",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548",
@@ -2603,6 +2607,7 @@
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
+"https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
@@ -3164,7 +3169,6 @@
 },
 "pending": [],
 "recent_roles": {
-"analog devices|design evaluation engineer intern": 1797035704.3902726,
 "general dynamics information technology|artificial intelligence machine learning associate intern": 1797042989.6256578,
 "tesla|product engineer intern applications engineering": 1797044599.543849,
 "id:8d28627e-0828-4acc-833d-cf53c4cce31f": 1797118519.695948,
@@ -3438,6 +3442,8 @@
 "mantech|c c developer intern": 1797897794.2498899,
 "bessemertrust|software engineer intern": 1797897794.2498899,
 "id:6293648004": 1797897794.2498899,
-"elementbiosciences|software development intern": 1797897794.2498899
+"elementbiosciences|software development intern": 1797897794.2498899,
+"nvidia|treasury accounting ai solution engineer intern": 1797899594.466184,
+"twentysixdefense|embedded software engineer intern": 1797899594.466184
 }
 }
