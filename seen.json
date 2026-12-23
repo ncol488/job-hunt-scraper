@@ -16,6 +16,7 @@
 "https://acquiredata.bamboohr.com/careers/26",
 "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064",
 "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+"https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
 "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
 "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666",
 "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396",
@@ -191,6 +192,7 @@
 "https://apply.workable.com/eluvio/j/F70F3473E7/apply",
 "https://apply.workable.com/enfos-inc/j/CA15908E0A/apply",
 "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+"https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
 "https://apply.workable.com/falcomm/j/41F139E6F7/apply",
 "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
 "https://apply.workable.com/geoprobe/j/C17B5D6E69/apply",
@@ -1740,6 +1742,7 @@
 "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true",
 "https://jobs.ashbyhq.com/vital-lyfe/c39b72aa-9ad5-43e7-a3fd-8ef2e152ee4b/application?embed=true",
 "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true",
+"https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
 "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true",
 "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab/application?embed=true",
 "https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3/application?embed=true",
@@ -3540,6 +3543,10 @@
 "thomsonreuters|research engineer intern": 1798054435.0034208,
 "analogdevices|analog design engineer intern": 1798056294.8363235,
 "id:8994178002": 1798058154.6202397,
-"samsungresearchamerica|research intern agentic browser research engineer": 1798058154.6202397
+"samsungresearchamerica|research intern agentic browser research engineer": 1798058154.6202397,
+"evolve|machine learning engineer intern edge ai model optimization": 1798069014.3216803,
+"id:913a3ccc-03cb-4431-b069-0a351b5eabb8": 1798069014.3216803,
+"weave|data engineer intern": 1798069014.3216803,
+"adobe|gtm ai engineer intern": 1798069014.3216803
 }
 }
