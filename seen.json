@@ -192,6 +192,7 @@
 "https://apply.workable.com/geoprobe/j/C17B5D6E69/apply",
 "https://apply.workable.com/infleqtion/j/762CA7A812/apply",
 "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply",
+"https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
 "https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply",
 "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply",
 "https://apply.workable.com/red-rabbit-robotics/j/5B8938477D/apply",
@@ -356,6 +357,7 @@
 "https://birdseyeaccount.bamboohr.com/careers/286",
 "https://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA",
 "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846",
+"https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
 "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361",
 "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
 "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363",
@@ -1926,6 +1928,7 @@
 "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply",
 "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c/apply",
 "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply",
+"https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
 "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
 "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
 "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply",
@@ -3506,6 +3509,10 @@
 "faith|ai engineer intern": 1797982541.7634575,
 "tesla|cell engineer intern cell qualification fleet analysis": 1797982541.7634575,
 "amentum|software engineer intern": 1797982541.7634575,
-"encepta|software developer co op": 1797982541.7634575
+"encepta|software developer co op": 1797982541.7634575,
+"bloomenergy|system test engineering software intern": 1797984281.7039268,
+"id:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7": 1797984281.7039268,
+"keplercommunications|embedded software engineer intern": 1797984281.7039268,
+"infleqtion|quantum software intern": 1797984281.7039268
 }
 }
