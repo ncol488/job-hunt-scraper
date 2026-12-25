@@ -3282,32 +3282,7 @@
 "rippling": "rippling",
 "aurora-operations-inc": "ashby"
 },
-"pending": [
-{
-"channel": "simplify",
-"company": "Siemens",
-"title": "Software Developer Intern - Lifecycle Collaboration Software",
-"location": "Mason, OH",
-"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
-"posted": 1798212995
-},
-{
-"channel": "simplify",
-"company": "iA",
-"title": "Software Development Engineer Intern",
-"location": "Binghamton, NY",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
-"posted": 1798212582
-},
-{
-"channel": "simplify",
-"company": "iA",
-"title": "Software Data Engineer Intern",
-"location": "Indianapolis, IN",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
-"posted": 1798212582
-}
-],
+"pending": [],
 "recent_roles": {
 "generaldynamicsmissionsystems|software engineer intern": 1797352366.7343645,
 "cartesiansystems|applied machine learning computer science phd intern": 1797352366.7343645,
@@ -3606,6 +3581,9 @@
 "ibm|application modernization developer intern": 1798214853.7283142,
 "ibm|software developer intern": 1798214853.7283142,
 "ibm|microarchitecture software intern ai accelerators research": 1798214853.7283142,
-"siemens|software development intern lcs": 1798214853.7283142
+"siemens|software development intern lcs": 1798214853.7283142,
+"siemens|software developer intern lifecycle collaboration software": 1798214913.2640758,
+"ia|software development engineer intern": 1798214913.2640758,
+"ia|software data engineer intern": 1798214913.2640758
 }
 }
