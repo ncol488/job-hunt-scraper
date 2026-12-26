@@ -2824,9 +2824,11 @@
 "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=8561dc70-9502-4e36-b2ca-32a125d2fbb7",
 "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7",
 "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a",
+"https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea",
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526",
+"https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
 "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-AI-ML---Data-Engineering_R52560",
 "https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080",
 "https://rexa.bamboohr.com/careers/134",
@@ -3418,8 +3420,6 @@
 },
 "pending": [],
 "recent_roles": {
-"schneiderelectric|ai ml engineer phd intern": 1797464156.302052,
-"schneiderelectric|software engineer intern": 1797464156.302052,
 "amazon|nlp engineer intern artificial general intelligence": 1797465955.194299,
 "id:4736969006": 1797465955.194299,
 "figure|embedded software engineer intern": 1797465955.194299,
@@ -3763,6 +3763,8 @@
 "linde|generative artificial intelligence machine learning intern": 1798302867.4217744,
 "revspring|software co op": 1798302867.4217744,
 "americofinanciallifeandannuity|software development intern": 1798302867.4217744,
-"northpointdevelopment|software engineer intern": 1798302867.4217744
+"northpointdevelopment|software engineer intern": 1798302867.4217744,
+"advancedassemblyproducts|ai automation engineer intern": 1798328204.9252105,
+"fishbeck|data science and ai machine learning intern": 1798328204.9252105
 }
 }
