@@ -984,6 +984,7 @@
 "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
 "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
 "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/USIS-Technology-Intern_J00178784",
+"https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
 "https://euna.bamboohr.com/careers/822",
 "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
 "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
@@ -2171,6 +2172,9 @@
 "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
 "https://jobs.smartrecruiters.com/WesternDigital/744000162353069",
 "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
+"https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600?ats=successfactors",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800?ats=successfactors",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300?ats=successfactors",
 "https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us",
 "https://jobs.uhsinc.com/jobs/367247?icims=1",
 "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us",
@@ -2510,6 +2514,7 @@
 "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350",
 "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345",
 "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742",
+"https://merl.clearcompany.com/careers/jobs/9806ab8c-3b04-4073-0708-0f44031d5c5e/apply",
 "https://metecs.applytojob.com/apply/XTBhKHIVhQ/Summer-Software-Internship",
 "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727",
 "https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731",
@@ -3102,6 +3107,7 @@
 "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
 "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101",
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
@@ -3725,6 +3731,13 @@
 "precisiondrilling|rig automation software engineer intern": 1798284970.1866834,
 "newyorkpowerauthority|ai engineer intern": 1798286771.1247654,
 "sargentlundy|software engineer intern": 1798286771.1247654,
-"voith|software development digital transformation intern": 1798286771.1247654
+"voith|software development digital transformation intern": 1798286771.1247654,
+"teradyne|mixed signal and analog circuit design engineer intern": 1798299507.0356793,
+"teradyne|ai engineer intern": 1798299507.0356793,
+"teradyne|test engineer co op": 1798299507.0356793,
+"electronictheatrecontrols|software engineer intern": 1798299507.0356793,
+"etc|software engineer intern": 1798299507.0356793,
+"mitsubishielectricresearchlaboratories|scientific machine learning for pde surrogate modeling intern": 1798299507.0356793,
+"ediblebrands|software engineer intern": 1798299507.0356793
 }
 }
