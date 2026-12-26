@@ -1365,6 +1365,7 @@
 "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005",
 "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005",
 "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743360005",
+"https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
 "https://job-boards.greenhouse.io/astronicscorporation/jobs/4431835009",
 "https://job-boards.greenhouse.io/atoms/jobs/8356071002",
 "https://job-boards.greenhouse.io/atoms/jobs/8909102002",
@@ -3330,8 +3331,6 @@
 },
 "pending": [],
 "recent_roles": {
-"nvidia|applied physics ml research intern": 1797381420.4325154,
-"amii|machine learning resident": 1797381420.4325154,
 "collaborativerobotics|software engineer intern agentic robotics": 1797388440.520246,
 "id:dccda7eb-ecb0-4b68-ad18-cc974c6904a5": 1797388440.520246,
 "collaborativerobotics|ai research engineer intern": 1797388440.520246,
@@ -3642,6 +3641,8 @@
 "sms|software developer intern": 1798230893.3722506,
 "aretassociates|science software development intern": 1798230893.3722506,
 "siemens|research intern scientific machine learning for physics and simulation": 1798232696.2449472,
-"siemens|research intern machine learning for electronics design automation": 1798232696.2449472
+"siemens|research intern machine learning for electronics design automation": 1798232696.2449472,
+"astera|applications engineer intern custom silicon": 1798245314.015358,
+"id:4766655005": 1798245314.015358
 }
 }
