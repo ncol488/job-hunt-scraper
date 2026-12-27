@@ -3134,6 +3134,7 @@
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295",
@@ -3423,7 +3424,6 @@
 },
 "pending": [],
 "recent_roles": {
-"qblockcomputing|embedded systems developer intern": 1797505463.4770777,
 "steelhead|software engineer co op": 1797507266.560806,
 "id:00cf1198-1670-4fb0-a5b9-aa2a744e4fe0": 1797507266.560806,
 "clariusmobilehealth|software development co op": 1797525157.0075529,
@@ -3746,6 +3746,7 @@
 "advancedassemblyproducts|ai automation engineer intern": 1798328204.9252105,
 "fishbeck|data science and ai machine learning intern": 1798328204.9252105,
 "acs|software engineer intern": 1798329894.9802063,
-"datadevice|software engineer intern software": 1798331625.4752576
+"datadevice|software engineer intern software": 1798331625.4752576,
+"americanindustrialtransport|software development quality assurance intern": 1798369461.2192187
 }
 }
