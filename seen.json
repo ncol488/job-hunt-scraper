@@ -2123,6 +2123,8 @@
 "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e/apply",
 "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633?ats=successfactors",
 "https://jobs.mcdonalds.com/job/Chicago-Global-Tech-Infrastructure-&-Operations-Intern-IL-60607/1449562300?ats=successfactors",
+"https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500?ats=successfactors",
+"https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800?ats=successfactors",
 "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600?ats=successfactors",
 "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500?ats=successfactors",
 "https://jobs.newellbrands.com/job/Huntersville-2027-Newell-Brands-Intern-Sales-AI-&-Analytics-Developer-Intern-Nort/1431281200?ats=successfactors",
@@ -2162,6 +2164,7 @@
 "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
 "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
 "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+"https://jobs.smartrecruiters.com/Intuitive/744000169163197",
 "https://jobs.smartrecruiters.com/Keenfinity/744000151397189",
 "https://jobs.smartrecruiters.com/LLNL/3743990016610216",
 "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
@@ -2173,6 +2176,7 @@
 "https://jobs.smartrecruiters.com/LuxeMediaLLC/89098193",
 "https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935",
 "https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529",
+"https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440",
 "https://jobs.smartrecruiters.com/QSL/744000162086264",
 "https://jobs.smartrecruiters.com/RegDeskInc/92145731",
 "https://jobs.smartrecruiters.com/RenesasElectronics/744000162544079",
@@ -3463,10 +3467,6 @@
 },
 "pending": [],
 "recent_roles": {
-"accenture|ai ml computational scientist intern": 1797626130.6599605,
-"corning|software engineer intern": 1797626130.6599605,
-"moog|design engineer intern embedded systems": 1797626130.6599605,
-"tokiomarinenorthamericaservices|software engineer intern application development": 1797626130.6599605,
 "evolve|front end software engineer intern": 1797635311.0005918,
 "cisco|software engineer full stack backend 1 intern": 1797636931.4626315,
 "tesla|software engineer intern vehicle ui development": 1797636931.4626315,
@@ -3766,6 +3766,9 @@
 "maximus|software engineer intern digital solutions": 1798488221.7401595,
 "keurigdrpepper|maintenance excellence data analyst industrial engineer co op engineering technology": 1798488221.7401595,
 "keurigdrpepper|mobile app development co op mobile app development information technology": 1798488301.0293684,
-"keurigdrpepper|platform integrations ecommerce co op platform integrations ecommerce engineering technology": 1798488301.0293684
+"keurigdrpepper|platform integrations ecommerce co op platform integrations ecommerce engineering technology": 1798488301.0293684,
+"murataamericas|test engineering software development intern": 1798490083.709913,
+"intuitivesurgical|reinforcement learning engineer intern": 1798490083.709913,
+"ournationalconversation|software development intern": 1798490083.709913
 }
 }
