@@ -4,6 +4,7 @@
 "simplify"
 ],
 "urls": [
+"http://codal.jobs?gh_jid=5520773008",
 "http://getfiber.ai/careers?gh_jid=5225258007",
 "http://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering",
 "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true",
@@ -2962,6 +2963,8 @@
 "https://simoncomputing.applicantpro.com/jobs/4115690",
 "https://simplify.jobs/p/4712ce89-b48c-4c1c-9db2-5b03917f8bb2",
 "https://simventions.jibeapply.com/jobs/1631?icims=1",
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
 "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482",
 "https://smule.bamboohr.com/careers/30",
 "https://smule.bamboohr.com/careers/31",
@@ -3467,14 +3470,6 @@
 },
 "pending": [],
 "recent_roles": {
-"cisco|software engineer full stack backend 1 intern": 1797636931.4626315,
-"tesla|software engineer intern vehicle ui development": 1797636931.4626315,
-"tesla|software integration engineer intern": 1797636931.4626315,
-"tesla|computer vision engineer intern cell qualification": 1797636931.4626315,
-"id:a23beae1-116c-4cd0-8282-2986ca069ebf": 1797636931.4626315,
-"mirego|software developer intern": 1797636931.4626315,
-"tesla|software engineer intern linux update systems": 1797636931.4626315,
-"tesla|software engineer intern robotaxi experience": 1797636931.4626315,
 "amazon|junior software development engineer intern jr developer program": 1797638931.6526759,
 "amazon|junior software development engineer intern": 1797638931.6526759,
 "amazon|junior software development engineer intern junior developer program": 1797638931.6526759,
@@ -3768,6 +3763,10 @@
 "keurigdrpepper|platform integrations ecommerce co op platform integrations ecommerce engineering technology": 1798488301.0293684,
 "murataamericas|test engineering software development intern": 1798490083.709913,
 "intuitivesurgical|reinforcement learning engineer intern": 1798490083.709913,
-"ournationalconversation|software development intern": 1798490083.709913
+"ournationalconversation|software development intern": 1798490083.709913,
+"id:5520773008": 1798500941.675052,
+"codal|full stack software engineer intern": 1798500941.675052,
+"bostonchildrenshospital|machine learning in brain image analysis intern coach college": 1798500941.675052,
+"bostonchildrenshospital|software engineer intern": 1798500941.675052
 }
 }
