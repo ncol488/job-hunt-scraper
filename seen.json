@@ -288,6 +288,7 @@
 "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
 "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
 "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+"https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
 "https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292",
 "https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea",
 "https://ats.rippling.com/omnis-corporation/jobs/e389ff2d-5be5-4571-8cc1-f361a139b753",
@@ -898,6 +899,7 @@
 "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1",
 "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593",
 "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
+"https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
 "https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900?ats=successfactors",
 "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866",
 "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1",
@@ -2219,6 +2221,7 @@
 "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
 "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800?ats=successfactors",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300?ats=successfactors",
 "https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us",
 "https://jobs.uhsinc.com/jobs/367247?icims=1",
@@ -3807,6 +3810,9 @@
 "forjmedical|software engineer intern": 1798574647.368963,
 "forjmedical|design software engineer intern": 1798574647.368963,
 "qualcomm|government technologies machine learning ai engineer intern multiple teams": 1798574647.368963,
-"saic|junior embedded software engineer intern": 1798576501.1921957
+"saic|junior embedded software engineer intern": 1798576501.1921957,
+"id:0919abc2-5aad-45ef-8139-da04aea0d0b1": 1798587300.5938509,
+"loop|ai software engineer intern": 1798587300.5938509,
+"teradyne|software engineering co op": 1798587300.5938509
 }
 }
