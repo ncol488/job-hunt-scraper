@@ -1831,6 +1831,7 @@
 "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true",
 "https://jobs.ashbyhq.com/skydio/6f5caf41-fa1d-4208-9bdc-82c72e5d3f17/application?embed=true",
 "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application?embed=true",
+"https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260/application?embed=true",
 "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application?embed=true",
 "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52/application?embed=true",
 "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9/application?embed=true",
@@ -2230,6 +2231,7 @@
 "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
 "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800?ats=successfactors",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300?ats=successfactors",
 "https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us",
@@ -2605,6 +2607,7 @@
 "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/AI-Developer-Intern_R-1756",
 "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
 "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
+"https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
 "https://motional.com/open-positions?gh_jid=8238599003",
 "https://motional.com/open-positions?gh_jid=8240616003",
 "https://motional.com/open-positions?gh_jid=8240747003",
@@ -3833,6 +3836,8 @@
 "royalbankofcanada|data engineer intern": 1798659390.0173311,
 "haemonetics|software development intern r d": 1798661190.209187,
 "id:4567390009": 1798661190.209187,
-"sitime|applications engineer co op": 1798661190.209187
+"sitime|applications engineer co op": 1798661190.209187,
+"moog|software engineer intern": 1798663109.9741814,
+"teradyne|design and verification engineer co op": 1798663109.9741814
 }
 }
