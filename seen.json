@@ -753,6 +753,7 @@
 "https://careers.qorvo.com/job/Greensboro-SOI-Design-Intern-NC-27409/1421670100?ats=successfactors",
 "https://careers.qorvo.com/job/Hillsboro-Test-Engineering-Intern-OR-97124/1421978100?ats=successfactors",
 "https://careers.qorvo.com/job/Richardson-Software-Engineer-Intern-TX-75080/1421457600?ats=successfactors",
+"https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044?ats=successfactors",
 "https://careers.rivian.com/jobs/33745?icims=1",
 "https://careers.rivian.com/jobs/33746?icims=1",
 "https://careers.rivian.com/jobs/33748?icims=1",
@@ -789,6 +790,7 @@
 "https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000?ats=successfactors",
 "https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500?ats=successfactors",
 "https://careers.trccompanies.com/jobs/26840?icims=1",
+"https://careers.usventure.com/us/en/job/R8572",
 "https://careers.uvahealth.org/us/en/job/R0089451",
 "https://careers.veeva.com/job/4df9c2ca-d702-4d41-af82-290deff66564/intern-software-engineer-summer-2026-pleasanton-ca",
 "https://careers.viasat.com/jobs/10478?icims=1&lang=en-us",
@@ -1002,6 +1004,7 @@
 "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
 "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251",
 "https://elementfleet.wd3.myworkdayjobs.com/External_Career_Site/job/Toronto/Forward-Deployed-Engineer--FDE--Intern--8-12-month-intern-_R105989",
+"https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517",
 "https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027",
 "https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027",
 "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404",
@@ -2144,6 +2147,7 @@
 "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
 "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
 "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply",
+"https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply",
 "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
 "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911/apply",
 "https://jobs.lever.co/zoox/07f0834f-06ec-44c7-a24b-3efa08589d38/apply",
@@ -3440,6 +3444,7 @@
 "https://www.williamblair.com/Careers/job-description?gh_jid=5242287007",
 "https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4",
 "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358",
+"https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
 "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481",
 "https://xradar.bamboohr.com/careers/203",
 "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626",
@@ -3849,6 +3854,11 @@
 "mitre|ai engineer intern": 1798673695.7479463,
 "genmab|data engineer and analyst intern databricks": 1798673695.7479463,
 "colorfuel|software developer intern": 1798673695.7479463,
-"uvahealth|undergraduate graduate research assistant intern vr ar developer": 1798673695.7479463
+"uvahealth|undergraduate graduate research assistant intern vr ar developer": 1798673695.7479463,
+"qualitest|software development intern": 1798675550.6139922,
+"woven|software engineer intern full stack": 1798675550.6139922,
+"id:8a2a89e6-21ea-48ae-b62e-fec680b8aedd": 1798675550.6139922,
+"idahonationallaboratory|embedded software engineer intern": 1798675550.6139922,
+"usventure|data analytics engineer intern": 1798675550.6139922
 }
 }
