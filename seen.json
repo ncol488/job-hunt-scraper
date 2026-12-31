@@ -2241,6 +2241,7 @@
 "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
 "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800?ats=successfactors",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400?ats=successfactors",
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300?ats=successfactors",
@@ -2252,6 +2253,8 @@
 "https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Software-Engineering/31931",
 "https://johndeere.eightfold.ai/careers/job/137483990019",
 "https://johndeere.eightfold.ai/careers/job/137483990265",
+"https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055?ats=successfactors",
+"https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455?ats=successfactors",
 "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790",
 "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Sioux-Falls-South-Dakota/Data-Processing-Systems-Engineer-Intern_R2130060",
 "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Sioux-Falls-South-Dakota/Image-Processing-Software-Engineer-Intern_R2130067",
@@ -3866,6 +3869,9 @@
 "id:6307415004": 1798677346.9103334,
 "id:8470421": 1798678906.8343265,
 "nuro|intern embedded software engineer": 1798678906.8343265,
-"shamrock|analytics engineer intern": 1798731456.6990921
+"shamrock|analytics engineer intern": 1798731456.6990921,
+"cnhindustrial|firmware software intern": 1798734889.1249485,
+"cnhindustrial|geomatics engineer intern": 1798734889.1249485,
+"teradyne|design engineer co op": 1798734889.1249485
 }
 }
