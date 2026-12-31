@@ -1944,6 +1944,7 @@
 "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
 "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
 "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1530",
+"https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
 "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780",
 "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123",
 "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
@@ -3532,7 +3533,6 @@
 },
 "pending": [],
 "recent_roles": {
-"copart|software engineer intern": 1797867421.1392698,
 "motional|engineer intern infrastructure data foundry": 1797869232.696999,
 "id:8238599003": 1797869232.696999,
 "puris|software engineer intern": 1797881637.573316,
@@ -3867,6 +3867,7 @@
 "daliofamilyoffice|knowledge engineer intern": 1798677346.9103334,
 "id:6307415004": 1798677346.9103334,
 "id:8470421": 1798678906.8343265,
-"nuro|intern embedded software engineer": 1798678906.8343265
+"nuro|intern embedded software engineer": 1798678906.8343265,
+"shamrock|analytics engineer intern": 1798731456.6990921
 }
 }
