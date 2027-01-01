@@ -1938,6 +1938,7 @@
 "https://jobs.constellationenergy.com/jobs/138708?icims=1",
 "https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us",
 "https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us",
+"https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
 "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986",
 "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
 "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199",
@@ -3540,15 +3541,6 @@
 },
 "pending": [],
 "recent_roles": {
-"analogdevices|design verification engineer intern": 1797971682.1023104,
-"nvidia|technical marketing engineer intern physical ai": 1797971682.1023104,
-"micron|system engineer intern hbm": 1797971682.1023104,
-"aerovironment|software engineer intern": 1797971682.1023104,
-"aerovironment|software engineering intern underwater robotics": 1797971682.1023104,
-"id:8994312002": 1797971682.1023104,
-"tapestry|phd resident machine learning optimization": 1797971682.1023104,
-"id:cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": 1797971682.1023104,
-"collaborativerobotics|robotics engineer intern": 1797971682.1023104,
 "id:8510153": 1797982541.7634575,
 "cylndrstudios|junior developer intern": 1797982541.7634575,
 "faith|ai engineer intern": 1797982541.7634575,
@@ -3832,6 +3824,7 @@
 "teradyne|design engineer co op": 1798734889.1249485,
 "bostondynamics|systems test engineer co op": 1798749307.9142404,
 "adidas|ai automation engineering intern software engineering": 1798799567.7092175,
-"churchofjesuschristoflatterdaysaints|software engineer technical intern": 1798805103.2373493
+"churchofjesuschristoflatterdaysaints|software engineer technical intern": 1798805103.2373493,
+"asburyautomotive|software development intern": 1798835824.064647
 }
 }
